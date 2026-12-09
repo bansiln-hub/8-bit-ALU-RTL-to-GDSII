@@ -1,0 +1,52 @@
+violation type: Horizontal congestion
+	srcs: net:_009_ net:_010_ net:_013_ net:_014_ net:_060_ net:_061_ net:_117_ net:_129_ net:_130_ net:_134_ net:_145_ net:_146_ net:_151_ net:_226_ net:_232_ net:net50
+	comment: capacity:8 usage:9 overflow:1 (vias)
+	bbox = (6.9000, 41.4000) - (13.8000, 48.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net2 net:_030_ net:_031_ net:_034_ net:_122_ net:_194_ net:_195_ net:_196_ net:_201_ net:_202_ net:_215_ net:_224_ net:_225_ net:_226_ net:net50
+	comment: capacity:9 usage:11 overflow:2 (wires + vias)
+	bbox = (13.8000, 13.8000) - (20.7000, 20.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:_025_ net:_027_ net:_031_ net:_034_ net:_122_ net:_173_ net:_195_ net:_196_ net:_201_ net:_202_ net:_214_ net:_215_ net:_224_ net:_225_ net:_226_ net:net50
+	comment: capacity:8 usage:10 overflow:2 (vias)
+	bbox = (20.7000, 13.8000) - (27.6000, 20.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net7 net:net8 net:net9 net:_008_ net:_035_ net:_036_ net:_038_ net:_039_ net:_090_ net:_122_ net:_135_ net:_136_ net:_172_ net:_184_ net:net50
+	comment: capacity:8 usage:10 overflow:2 (wires + vias)
+	bbox = (20.7000, 27.6000) - (27.6000, 34.5000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:_008_ net:_012_ net:_038_ net:_039_ net:_042_ net:_057_ net:_096_ net:_131_ net:_153_ net:_157_ net:_160_
+	comment: capacity:8 usage:11 overflow:3 (wires + vias)
+	bbox = (20.7000, 34.5000) - (27.6000, 41.4000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_013_ net:_014_ net:_042_ net:_043_ net:_059_ net:_061_ net:_097_ net:_100_ net:_103_ net:_108_ net:_117_ net:_118_ net:_134_ net:_151_ net:_178_ net:net50
+	comment: capacity:8 usage:10 overflow:2 (wires + vias)
+	bbox = (20.7000, 41.4000) - (27.6000, 48.3000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:_025_ net:_027_ net:_031_ net:_090_ net:_173_ net:_201_ net:_214_ net:_215_ net:_224_ net:_225_ net:_226_ net:net50
+	comment: capacity:9 usage:10 overflow:1 (wires + vias)
+	bbox = (27.6000, 13.8000) - (34.5000, 20.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:net6 net:net7 net:net21 net:_027_ net:_028_ net:_122_ net:_125_ net:_147_ net:_173_ net:_182_ net:_192_ net:_225_ net:net57 net:net50
+	comment: capacity:10 usage:12 overflow:2 (wires + vias)
+	bbox = (27.6000, 20.7000) - (34.5000, 27.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net4 net:net12 net:net21 net:_000_ net:_004_ net:_024_ net:_050_ net:_173_ net:_199_ net:_213_ net:net60 net:Result[1] net:net50
+	comment: capacity:6 usage:8 overflow:2 (wires + vias)
+	bbox = (34.5000, 6.9000) - (41.4000, 13.8000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:net4 net:net5 net:_025_ net:_027_ net:_068_ net:_077_ net:_090_ net:_173_ net:_214_ net:_215_ net:_225_ net:net50
+	comment: capacity:6 usage:8 overflow:2 (wires + vias)
+	bbox = (34.5000, 13.8000) - (41.4000, 20.7000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:net6 net:net7 net:net8 net:net21 net:_027_ net:_028_ net:_074_ net:_080_ net:_122_ net:_125_ net:_147_ net:_173_ net:_192_ net:net57 net:net50
+	comment: capacity:8 usage:11 overflow:3 (wires + vias)
+	bbox = (34.5000, 20.7000) - (41.4000, 27.6000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:net1 net:net2 net:_057_ net:_069_ net:_089_ net:_090_ net:_092_ net:_157_ net:_172_ net:_174_ net:_175_ net:net50
+	comment: capacity:5 usage:8 overflow:3 (wires + vias)
+	bbox = (34.5000, 34.5000) - (41.4000, 41.4000) on Layer met3
+violation type: Horizontal congestion
+	srcs: net:_043_ net:_046_ net:_054_ net:_059_ net:_071_ net:_092_ net:_100_ net:_103_ net:_108_ net:_109_ net:_110_ net:_118_ net:_151_ net:_178_
+	comment: capacity:7 usage:8 overflow:1 (vias)
+	bbox = (34.5000, 41.4000) - (41.4000, 48.3000) on Layer met3

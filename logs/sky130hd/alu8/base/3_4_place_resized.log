@@ -1,0 +1,68 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db -hier ./results/sky130hd/alu8/base/3_3_place_gp.odb
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+read_sdc ./results/sky130hd/alu8/base/3_3_place_gp.sdc
+source /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+estimate_parasitics -placement
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       296
+       10 |     +5.3% |       5 |       6 |             6 |       286
+       20 |     +7.5% |       8 |       9 |             9 |       276
+       30 |     +7.5% |       8 |       9 |             9 |       266
+       40 |     +8.2% |       9 |      10 |            10 |       256
+       50 |     +8.2% |       9 |      10 |            10 |       246
+       60 |     +8.2% |       9 |      10 |            10 |       236
+       70 |     +8.2% |       9 |      10 |            10 |       226
+       80 |     +8.2% |       9 |      10 |            10 |       216
+       90 |     +8.2% |       9 |      10 |            10 |       206
+      100 |     +8.2% |       9 |      10 |            10 |       196
+      110 |     +8.2% |       9 |      10 |            10 |       186
+      120 |     +8.2% |       9 |      10 |            10 |       176
+      130 |     +8.2% |       9 |      10 |            10 |       166
+      140 |     +8.2% |       9 |      10 |            10 |       156
+      150 |     +8.2% |       9 |      10 |            10 |       146
+      160 |     +8.2% |       9 |      10 |            10 |       136
+      170 |     +8.2% |       9 |      10 |            10 |       126
+      180 |     +8.2% |       9 |      10 |            10 |       116
+      190 |     +8.2% |       9 |      10 |            10 |       106
+      200 |     +8.2% |       9 |      10 |            10 |        96
+      210 |     +8.2% |       9 |      10 |            10 |        86
+      220 |     +8.2% |       9 |      10 |            10 |        76
+      230 |     +8.2% |       9 |      10 |            10 |        66
+      240 |     +8.2% |       9 |      10 |            10 |        56
+      250 |     +8.2% |       9 |      10 |            10 |        46
+      260 |     +8.2% |       9 |      10 |            10 |        36
+      270 |     +8.2% |       9 |      10 |            10 |        26
+      280 |     +8.2% |       9 |      10 |            10 |        16
+      290 |     +8.2% |       9 |      10 |            10 |         6
+    final |     +8.2% |       9 |      10 |            10 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 10 slew violations.
+[INFO RSZ-0036] Found 10 capacitance violations.
+[INFO RSZ-0039] Resized 9 instances.
+[INFO RSZ-0038] Inserted 10 buffers in 10 nets.
+Floating nets: 
+Report metrics stage 3, resizer...
+No registers in design
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 2407 um^2 64% utilization.
+Instance count before 297, after 307
+Pin count before 882, after 902
+write_sdc -no_timestamp ./results/sky130hd/alu8/base/3_4_place_resized.sdc
+write_db ./results/sky130hd/alu8/base/3_4_place_resized.odb
+Elapsed time: 0:00.56[h:]min:sec. CPU time: user 0.45 sys 0.09 (96%). Peak memory: 139888KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+3_4_place_resized      .odb          0        1     0.96      136 6bf951a1ef
+3_4_place_resized      .sdc                                       a5e1584ae7

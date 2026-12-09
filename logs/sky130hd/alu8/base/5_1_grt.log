@@ -1,0 +1,303 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db -hier ./results/sky130hd/alu8/base/4_cts.odb
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+read_sdc ./results/sky130hd/alu8/base/4_cts.sdc
+source /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+pin_access
+[INFO DRT-0149] Reading tech and libs.
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+
+Units:                1000
+Number of layers:     13
+Number of macros:     441
+Number of vias:       29
+Number of viarulegen: 25
+
+[INFO DRT-0150] Reading design.
+
+Design:                   alu8
+Die area:                 ( 0 0 ) ( 65740 65740 )
+Number of track patterns: 12
+Number of DEF vias:       0
+Number of components:     307
+Number of terminals:      31
+Number of snets:          2
+Number of nets:           306
+
+[INFO DRT-0167] List of default vias:
+  Layer via
+    default via: M1M2_PR
+  Layer via2
+    default via: M2M3_PR
+  Layer via3
+    default via: M3M4_PR
+  Layer via4
+    default via: M4M5_PR
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 96.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete FR_MASTERSLICE.
+[INFO DRT-0024]   Complete Fr_VIA.
+[INFO DRT-0024]   Complete li1.
+[INFO DRT-0024]   Complete mcon.
+[INFO DRT-0024]   Complete met1.
+[INFO DRT-0024]   Complete via.
+[INFO DRT-0024]   Complete met2.
+[INFO DRT-0024]   Complete via2.
+[INFO DRT-0024]   Complete met3.
+[INFO DRT-0024]   Complete via3.
+[INFO DRT-0024]   Complete met4.
+[INFO DRT-0024]   Complete via4.
+[INFO DRT-0024]   Complete met5.
+[INFO DRT-0033] FR_MASTERSLICE shape region query size = 0.
+[INFO DRT-0033] FR_VIA shape region query size = 0.
+[INFO DRT-0033] li1 shape region query size = 6542.
+[INFO DRT-0033] mcon shape region query size = 3868.
+[INFO DRT-0033] met1 shape region query size = 724.
+[INFO DRT-0033] via shape region query size = 230.
+[INFO DRT-0033] met2 shape region query size = 154.
+[INFO DRT-0033] via2 shape region query size = 184.
+[INFO DRT-0033] met3 shape region query size = 151.
+[INFO DRT-0033] via3 shape region query size = 184.
+[INFO DRT-0033] met4 shape region query size = 58.
+[INFO DRT-0033] via4 shape region query size = 8.
+[INFO DRT-0033] met5 shape region query size = 16.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0078]   Complete 754 pins.
+[INFO DRT-0081]   Complete 96 unique inst patterns.
+[INFO DRT-0084]   Complete 159 groups.
+#scanned instances     = 307
+#unique  instances     = 96
+#stdCellGenAp          = 3555
+#stdCellValidPlanarAp  = 26
+#stdCellValidViaAp     = 2360
+#stdCellPinNoAp        = 5
+#stdCellPinCnt         = 902
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:00:37, elapsed time = 00:00:08, memory = 127.94 (MB), peak = 126.84 (MB)
+Took 9 seconds: pin_access
+set_global_routing_layer_adjustment met1 0.10000000149011612
+set_global_routing_layer_adjustment met2 0.10000000149011612
+set_global_routing_layer_adjustment met3 0.10000000149011612
+set_global_routing_layer_adjustment met4 0.10000000149011612
+set_global_routing_layer_adjustment met5 0.10000000149011612
+global_route -congestion_report_file ./reports/sky130hd/alu8/base/congestion.rpt -congestion_iterations 10 -congestion_report_iter_step 5 -verbose -use_cugr
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 15
+[INFO GRT-0019] Found 0 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 25
+Design statistics
+Nets:                306
+Special nets:        2
+Routing layers:      6
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical         1144          1144          0.00%
+met1       Horizontal       1170          1053          10.00%
+met2       Vertical         1092           983          9.98%
+met3       Horizontal        701           631          9.99%
+met4       Vertical          480           432          10.00%
+met5       Horizontal         88            79          10.23%
+---------------------------------------------------------------
+
+Stage 1: Pattern routing.
+Nets with overflow: 82.
+Stage 2: Pattern routing with detours.
+Nets with overflow: 82.
+Stage 3: Maze routing on sparsified graph.
+Nets with overflow: 84.
+Routing statistics
+Wire length:           13140
+Total via count:       1703
+Total overflow:        26
+Min resource:          -3.2428985641918313
+Bottleneck:            (3, 3, 5)
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1               1144            28            2.45%             0 /  0 /  0
+met1              1053           156           14.81%             0 /  0 /  0
+met2               983           398           40.49%             0 /  0 /  0
+met3               631           415           65.77%             3 /  0 / 27
+met4               432             0            0.00%             0 /  0 /  0
+met5                79             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total             4322           997           23.07%             3 /  0 / 27
+
+[INFO GRT-0018] Total wirelength: 7872 um
+[INFO GRT-0014] Routed nets: 294
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:00:00
+[WARNING STA-0450] virtual clock virtual_clk can not be propagated.
+estimate_parasitics -global_routing
+Perform buffer insertion and gate resizing...
+repair_design -verbose -match_cell_footprint
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       306
+       10 |     +2.7% |       6 |       4 |             6 |       296
+       20 |     +2.9% |       9 |       5 |             9 |       286
+       30 |     +2.9% |       9 |       5 |             9 |       276
+       40 |     +3.7% |      10 |       6 |            10 |       266
+       50 |     +3.7% |      10 |       6 |            10 |       256
+       60 |     +3.7% |      10 |       6 |            10 |       246
+       70 |     +3.7% |      10 |       6 |            10 |       236
+       80 |     +3.7% |      10 |       6 |            10 |       226
+       90 |     +3.7% |      10 |       6 |            10 |       216
+      100 |     +3.7% |      10 |       6 |            10 |       206
+      110 |     +3.7% |      10 |       6 |            10 |       196
+      120 |     +3.7% |      10 |       6 |            10 |       186
+      130 |     +3.7% |      10 |       6 |            10 |       176
+      140 |     +3.7% |      10 |       6 |            10 |       166
+      150 |     +3.7% |      10 |       6 |            10 |       156
+      160 |     +3.7% |      10 |       6 |            10 |       146
+[WARNING RSZ-0104] Net _244_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _242_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _240_ only has one pin. Check if it is intended to be dangling.
+      170 |     +3.7% |      10 |       6 |            10 |       136
+      180 |     +3.7% |      10 |       6 |            10 |       126
+      190 |     +3.7% |      10 |       6 |            10 |       116
+      200 |     +3.7% |      10 |       6 |            10 |       106
+      210 |     +3.7% |      10 |       6 |            10 |        96
+      220 |     +3.7% |      10 |       6 |            10 |        86
+[WARNING RSZ-0104] Net _245_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _243_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _241_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _239_ only has one pin. Check if it is intended to be dangling.
+      230 |     +3.7% |      10 |       6 |            10 |        76
+[WARNING RSZ-0104] Net _238_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _237_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _236_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _235_ only has one pin. Check if it is intended to be dangling.
+[WARNING RSZ-0104] Net _234_ only has one pin. Check if it is intended to be dangling.
+      240 |     +3.7% |      10 |       6 |            10 |        66
+      250 |     +3.7% |      10 |       6 |            10 |        56
+      260 |     +3.7% |      10 |       6 |            10 |        46
+      270 |     +3.7% |      10 |       6 |            10 |        36
+      280 |     +3.7% |      10 |       6 |            10 |        26
+      290 |     +3.7% |      10 |       6 |            10 |        16
+      300 |     +3.7% |      10 |       6 |            10 |         6
+    final |     +3.7% |      10 |       6 |            10 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 10 slew violations.
+[INFO RSZ-0036] Found 10 capacitance violations.
+[INFO RSZ-0039] Resized 10 instances.
+[INFO RSZ-0038] Inserted 6 buffers in 10 nets.
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 3771.12 um^2, Instances area: 2497.40 um^2, Utilization: 66.2%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                     265
+Diamond Move Success:            265 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement        138.7 u
+average displacement        0.4 u
+max displacement            8.3 u
+original HPWL            4139.7 u
+legalized HPWL           4326.0 u
+delta HPWL                    5 %
+
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/alu8/base/congestion_post_repair_design.rpt
+Repair setup and hold violations...
+estimate_parasitics -global_routing
+repair_timing -setup_margin 0 -hold_margin 0 -phases LEGACY -repair_tns 100 -match_cell_footprint -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0033] No hold violations found.
+global_route -start_incremental
+detailed_placement
+[INFO DPL-0006] Core area: 3771.12 um^2, Instances area: 2497.40 um^2, Utilization: 66.2%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+Movements Summary
+---------------------------------------
+Total cells:                     265
+Diamond Move Success:            265 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL            4326.0 u
+legalized HPWL           4326.0 u
+delta HPWL                    0 %
+
+check_placement -verbose
+global_route -end_incremental -congestion_report_file ./reports/sky130hd/alu8/base/congestion_post_repair_timing.rpt
+estimate_parasitics -global_routing
+Repair antennas...
+[INFO GRT-0012] Found 0 antenna violations.
+check_placement -verbose
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Estimate parasitics...
+estimate_parasitics -global_routing
+Report metrics stage 5, global route...
+No registers in design
+
+==========================================================================
+global route report_design_area
+--------------------------------------------------------------------------
+Design area 2497 um^2 66% utilization.
+[INFO FLW-0007] clock virtual_clk period 20.000000
+[INFO FLW-0008] Clock virtual_clk period 9.019
+[INFO FLW-0009] Clock virtual_clk slack 10.506
+write_sdc -no_timestamp ./results/sky130hd/alu8/base/updated_clks.sdc
+[WARNING STA-0450] virtual clock virtual_clk can not be propagated.
+[INFO FLW-0011] Path endpoint path count 22
+write_sdc -no_timestamp ./results/sky130hd/alu8/base/5_1_grt.sdc
+write_db ./results/sky130hd/alu8/base/5_1_grt.odb
+Elapsed time: 0:11.04[h:]min:sec. CPU time: user 45.31 sys 0.27 (412%). Peak memory: 346244KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_1_grt                .odb         11       46     4.13      338 52050c47c7
+5_1_grt                .sdc                                       a5e1584ae7

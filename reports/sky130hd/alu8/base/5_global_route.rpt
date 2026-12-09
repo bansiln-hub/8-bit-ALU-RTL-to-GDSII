@@ -1,0 +1,339 @@
+
+==========================================================================
+global route report_tns
+--------------------------------------------------------------------------
+tns max 0.00
+
+==========================================================================
+global route report_wns
+--------------------------------------------------------------------------
+wns max 0.00
+
+==========================================================================
+global route report_worst_slack
+--------------------------------------------------------------------------
+worst slack max 10.51
+
+==========================================================================
+global route report_clock_min_period
+--------------------------------------------------------------------------
+virtual_clk period_min = 9.49 fmax = 105.33
+
+==========================================================================
+global route report_clock_skew
+--------------------------------------------------------------------------
+Clock virtual_clk
+No launch/capture paths found.
+
+
+==========================================================================
+global route report_checks -path_delay min
+--------------------------------------------------------------------------
+Startpoint: ALU_Sel[2] (input port clocked by virtual_clk)
+Endpoint: Result[2] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock virtual_clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.00    1.00 ^ input external delay
+     1    0.01    0.00    0.00    1.00 ^ ALU_Sel[2] (in)
+                                         ALU_Sel[2] (net)
+                  0.00    0.00    1.00 ^ input3/A (sky130_fd_sc_hd__clkdlybuf4s50_1)
+     1    0.00    0.05    0.46    1.46 ^ input3/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+                                         net3 (net)
+                  0.05    0.00    1.46 ^ place50/A (sky130_fd_sc_hd__buf_4)
+    24    0.10    0.28    0.28    1.74 ^ place50/X (sky130_fd_sc_hd__buf_4)
+                                         net50 (net)
+                  0.28    0.01    1.74 ^ _326_/A1 (sky130_fd_sc_hd__o311ai_4)
+     2    0.01    0.08    0.16    1.90 v _326_/Y (sky130_fd_sc_hd__o311ai_4)
+                                         net23 (net)
+                  0.08    0.00    1.90 v wire47/A (sky130_fd_sc_hd__buf_8)
+     1    0.01    0.03    0.13    2.04 v wire47/X (sky130_fd_sc_hd__buf_8)
+                                         net58 (net)
+                  0.03    0.00    2.04 v wire58/A (sky130_fd_sc_hd__buf_12)
+     1    5.00    2.36    1.67    3.71 v wire58/X (sky130_fd_sc_hd__buf_12)
+                                         Result[2] (net)
+                  2.38    0.18    3.89 v Result[2] (out)
+                                  3.89   data arrival time
+
+                  0.00    0.00    0.00   clock virtual_clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.00    0.00   clock reconvergence pessimism
+                         -1.00   -1.00   output external delay
+                                 -1.00   data required time
+-----------------------------------------------------------------------------
+                                 -1.00   data required time
+                                 -3.89   data arrival time
+-----------------------------------------------------------------------------
+                                  4.89   slack (MET)
+
+
+
+==========================================================================
+global route report_checks -path_delay max
+--------------------------------------------------------------------------
+Startpoint: A[1] (input port clocked by virtual_clk)
+Endpoint: Zero (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock virtual_clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.00    1.00 ^ input external delay
+     1    0.01    0.00    0.00    1.00 ^ A[1] (in)
+                                         A[1] (net)
+                  0.00    0.00    1.00 ^ input5/A (sky130_fd_sc_hd__clkdlybuf4s50_1)
+     8    0.05    0.51    0.79    1.79 ^ input5/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+                                         net5 (net)
+                  0.51    0.00    1.79 ^ _350_/A (sky130_fd_sc_hd__clkinvlp_4)
+     3    0.03    0.21    0.32    2.11 v _350_/Y (sky130_fd_sc_hd__clkinvlp_4)
+                                         _003_ (net)
+                  0.21    0.00    2.12 v _447_/A (sky130_fd_sc_hd__fa_1)
+     2    0.01    0.11    0.52    2.63 v _447_/COUT (sky130_fd_sc_hd__fa_1)
+                                         _005_ (net)
+                  0.11    0.00    2.63 v _407_/A_N (sky130_fd_sc_hd__nand2b_1)
+     2    0.01    0.10    0.21    2.85 v _407_/Y (sky130_fd_sc_hd__nand2b_1)
+                                         _113_ (net)
+                  0.10    0.00    2.85 v _410_/A1 (sky130_fd_sc_hd__a21oi_1)
+     2    0.01    0.21    0.22    3.07 ^ _410_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         _116_ (net)
+                  0.21    0.00    3.07 ^ _428_/B (sky130_fd_sc_hd__nor3_1)
+     1    0.01    0.08    0.10    3.17 v _428_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _130_ (net)
+                  0.08    0.00    3.17 v _444_/A2 (sky130_fd_sc_hd__o31a_4)
+     2    0.02    0.07    0.36    3.53 v _444_/X (sky130_fd_sc_hd__o31a_4)
+                                         net25 (net)
+                  0.07    0.00    3.53 v _275_/A (sky130_fd_sc_hd__or3b_1)
+     1    0.01    0.10    0.43    3.96 v _275_/X (sky130_fd_sc_hd__or3b_1)
+                                         _168_ (net)
+                  0.10    0.00    3.96 v _344_/C (sky130_fd_sc_hd__nor4b_2)
+     1    0.01    0.39    0.39    4.35 ^ _344_/Y (sky130_fd_sc_hd__nor4b_2)
+                                         net29 (net)
+                  0.39    0.00    4.35 ^ wire41/A (sky130_fd_sc_hd__buf_8)
+     1    0.01    0.04    0.16    4.50 ^ wire41/X (sky130_fd_sc_hd__buf_8)
+                                         net51 (net)
+                  0.04    0.00    4.50 ^ wire51/A (sky130_fd_sc_hd__buf_12)
+     1    5.00    5.51    3.82    8.32 ^ wire51/X (sky130_fd_sc_hd__buf_12)
+                                         Zero (net)
+                  5.52    0.18    8.49 ^ Zero (out)
+                                  8.49   data arrival time
+
+                  0.00   20.00   20.00   clock virtual_clk (rise edge)
+                          0.00   20.00   clock network delay (ideal)
+                          0.00   20.00   clock reconvergence pessimism
+                         -1.00   19.00   output external delay
+                                 19.00   data required time
+-----------------------------------------------------------------------------
+                                 19.00   data required time
+                                 -8.49   data arrival time
+-----------------------------------------------------------------------------
+                                 10.51   slack (MET)
+
+
+
+==========================================================================
+global route report_checks -unconstrained
+--------------------------------------------------------------------------
+Startpoint: A[1] (input port clocked by virtual_clk)
+Endpoint: Zero (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock virtual_clk (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          1.00    1.00 ^ input external delay
+     1    0.01    0.00    0.00    1.00 ^ A[1] (in)
+                                         A[1] (net)
+                  0.00    0.00    1.00 ^ input5/A (sky130_fd_sc_hd__clkdlybuf4s50_1)
+     8    0.05    0.51    0.79    1.79 ^ input5/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+                                         net5 (net)
+                  0.51    0.00    1.79 ^ _350_/A (sky130_fd_sc_hd__clkinvlp_4)
+     3    0.03    0.21    0.32    2.11 v _350_/Y (sky130_fd_sc_hd__clkinvlp_4)
+                                         _003_ (net)
+                  0.21    0.00    2.12 v _447_/A (sky130_fd_sc_hd__fa_1)
+     2    0.01    0.11    0.52    2.63 v _447_/COUT (sky130_fd_sc_hd__fa_1)
+                                         _005_ (net)
+                  0.11    0.00    2.63 v _407_/A_N (sky130_fd_sc_hd__nand2b_1)
+     2    0.01    0.10    0.21    2.85 v _407_/Y (sky130_fd_sc_hd__nand2b_1)
+                                         _113_ (net)
+                  0.10    0.00    2.85 v _410_/A1 (sky130_fd_sc_hd__a21oi_1)
+     2    0.01    0.21    0.22    3.07 ^ _410_/Y (sky130_fd_sc_hd__a21oi_1)
+                                         _116_ (net)
+                  0.21    0.00    3.07 ^ _428_/B (sky130_fd_sc_hd__nor3_1)
+     1    0.01    0.08    0.10    3.17 v _428_/Y (sky130_fd_sc_hd__nor3_1)
+                                         _130_ (net)
+                  0.08    0.00    3.17 v _444_/A2 (sky130_fd_sc_hd__o31a_4)
+     2    0.02    0.07    0.36    3.53 v _444_/X (sky130_fd_sc_hd__o31a_4)
+                                         net25 (net)
+                  0.07    0.00    3.53 v _275_/A (sky130_fd_sc_hd__or3b_1)
+     1    0.01    0.10    0.43    3.96 v _275_/X (sky130_fd_sc_hd__or3b_1)
+                                         _168_ (net)
+                  0.10    0.00    3.96 v _344_/C (sky130_fd_sc_hd__nor4b_2)
+     1    0.01    0.39    0.39    4.35 ^ _344_/Y (sky130_fd_sc_hd__nor4b_2)
+                                         net29 (net)
+                  0.39    0.00    4.35 ^ wire41/A (sky130_fd_sc_hd__buf_8)
+     1    0.01    0.04    0.16    4.50 ^ wire41/X (sky130_fd_sc_hd__buf_8)
+                                         net51 (net)
+                  0.04    0.00    4.50 ^ wire51/A (sky130_fd_sc_hd__buf_12)
+     1    5.00    5.51    3.82    8.32 ^ wire51/X (sky130_fd_sc_hd__buf_12)
+                                         Zero (net)
+                  5.52    0.18    8.49 ^ Zero (out)
+                                  8.49   data arrival time
+
+                  0.00   20.00   20.00   clock virtual_clk (rise edge)
+                          0.00   20.00   clock network delay (ideal)
+                          0.00   20.00   clock reconvergence pessimism
+                         -1.00   19.00   output external delay
+                                 19.00   data required time
+-----------------------------------------------------------------------------
+                                 19.00   data required time
+                                 -8.49   data arrival time
+-----------------------------------------------------------------------------
+                                 10.51   slack (MET)
+
+
+
+==========================================================================
+global route report_check_types -max_slew -max_cap -max_fanout -violators
+--------------------------------------------------------------------------
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+wire58/X                                5.40    5.51   -0.11 (VIOLATED)
+wire51/X                                5.40    5.51   -0.11 (VIOLATED)
+wire63/X                                5.01    5.09   -0.09 (VIOLATED)
+wire62/X                                5.01    5.09   -0.08 (VIOLATED)
+wire64/X                                5.01    5.08   -0.08 (VIOLATED)
+wire61/X                                5.01    5.08   -0.08 (VIOLATED)
+wire57/X                                5.40    5.47   -0.07 (VIOLATED)
+wire66/X                                5.01    5.07   -0.07 (VIOLATED)
+wire52/X                                5.40    5.46   -0.06 (VIOLATED)
+wire65/X                                5.01    5.07   -0.06 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+wire63/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire62/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire64/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire61/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire58/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire66/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire65/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire51/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire57/X                                5.00    5.00   -0.00 (VIOLATED)
+
+wire52/X                                5.00    5.00   -0.00 (VIOLATED)
+
+
+==========================================================================
+global route max_slew_check_slack
+--------------------------------------------------------------------------
+-0.11397016793489456
+
+==========================================================================
+global route max_slew_check_limit
+--------------------------------------------------------------------------
+5.398754119873047
+
+==========================================================================
+global route max_slew_check_slack_limit
+--------------------------------------------------------------------------
+-0.0211
+
+==========================================================================
+global route max_fanout_check_slack
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+global route max_fanout_check_limit
+--------------------------------------------------------------------------
+1.0000000150474662e+30
+
+==========================================================================
+global route max_capacitance_check_slack
+--------------------------------------------------------------------------
+-0.0034711817279458046
+
+==========================================================================
+global route max_capacitance_check_limit
+--------------------------------------------------------------------------
+5.0
+
+==========================================================================
+global route max_capacitance_check_slack_limit
+--------------------------------------------------------------------------
+-0.0007
+
+==========================================================================
+global route max_slew_violation_count
+--------------------------------------------------------------------------
+max slew violation count 10
+
+==========================================================================
+global route max_fanout_violation_count
+--------------------------------------------------------------------------
+max fanout violation count 0
+
+==========================================================================
+global route max_cap_violation_count
+--------------------------------------------------------------------------
+max cap violation count 10
+
+==========================================================================
+global route setup_violation_count
+--------------------------------------------------------------------------
+setup violation count 0
+
+==========================================================================
+global route hold_violation_count
+--------------------------------------------------------------------------
+hold violation count 0
+
+==========================================================================
+global route critical path delay
+--------------------------------------------------------------------------
+8.4942
+
+==========================================================================
+global route critical path slack
+--------------------------------------------------------------------------
+10.5058
+
+==========================================================================
+global route slack div critical path delay
+--------------------------------------------------------------------------
+123.682042
+
+==========================================================================
+global route report_power
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          4.62e-05   1.05e-03   1.01e-09   1.10e-03 100.0%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  4.62e-05   1.05e-03   1.01e-09   1.10e-03 100.0%
+                           4.2%      95.8%       0.0%

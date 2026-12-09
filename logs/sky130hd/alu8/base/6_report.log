@@ -1,0 +1,20 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db -hier ./results/sky130hd/alu8/base/6_1_fill.odb
+[WARNING ORD-0012] Hierarchical flow (-hier) is currently in development and may cause multiple issues. Do not use in production environments.
+read_sdc ./results/sky130hd/alu8/base/6_1_fill.sdc
+source /home/bansil/OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+[WARNING STA-0450] virtual clock virtual_clk can not be propagated.
+write_sdc -no_timestamp ./results/sky130hd/alu8/base/6_final.sdc
+write_db ./results/sky130hd/alu8/base/6_final.odb
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+Writing failure checkpoint ./results/sky130hd/alu8/base/6_report-failed.odb
+Error: run_step.tcl, 31 invalid command name "set_extraction_rules_file"
+Elapsed time: 0:00.45[h:]min:sec. CPU time: user 0.40 sys 0.03 (96%). Peak memory: 121828KB.
